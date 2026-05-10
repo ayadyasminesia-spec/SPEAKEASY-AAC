@@ -1,0 +1,6 @@
+{
+  "name": "SpeakEasy AAC: Autisme & Communication",
+  "description": "Application de communication augmentée (CAA) professionnelle inspirée de Spoken et Leeloo. Aide les personnes autistes ou ayant des troubles du langage à communiquer en créant des phrases avec des pictogrammes. Support multilingue : Français, Arabe et Kabyle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
